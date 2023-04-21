@@ -1,0 +1,1 @@
+Search bar, making rudimentary dark and light mode, making rudimentary tags for software
