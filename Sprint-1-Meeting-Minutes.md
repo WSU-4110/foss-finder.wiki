@@ -1,0 +1,1 @@
+Settling on website instead of mobile app, organizing front and back end, formatting the web page.
